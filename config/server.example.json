@@ -1,0 +1,6 @@
+{
+  "listen": "127.0.0.1",
+  "port": 9210,
+  "psk": "CHANGE_ME",
+  "certificate": null
+}

@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
+  </PropertyGroup>
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+    <PackageReference Include="JsonSchema.Net" Version="9.4.0" />
+    <Compile Include="../windows/native/protocol/NativeRequest.cs" Link="NativeRequest.cs" />
+    <EmbeddedResource Include="../windows/native/protocol.schema.json" LogicalName="DeepSeek.Cua.NativeRequestSchema.json" />
+  </ItemGroup>
+</Project>

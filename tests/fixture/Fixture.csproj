@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <RollForward>Major</RollForward>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../transport/Cua.Transport.csproj" />
+    <Compile Include="../../windows/native/entry/ApplicationCatalog.cs;../../windows/native/entry/WindowTraits.cs;../../windows/native/entry/CaptureLayout.cs;../../windows/native/entry/ClipboardPaste.cs;../../windows/native/protocol/TextSelection.cs" />
+  </ItemGroup>
+</Project>
